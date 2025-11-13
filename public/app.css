@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  background: url("https://cdn.pixabay.com/photo/2017/01/20/00/30/pink-ribbon-1991045_1280.jpg")
+    center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* About Section */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.about h2 {
+  
+  margin-bottom: 15px;
+}
+
+/* Contact Section */
+.contact {
+  background: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  
+  margin-bottom: 20px;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+}
+
+button {
+  
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #c2185b;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .overlay {
+    padding: 20px;
+  }
+}
+
+
+
+.home-div{
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+ 
+  height: 500px;
+  background-color: rgb(78, 98, 228);
+  
+}
+
+
+.border-under{
+  display: block;
+  width: 200px;
+  height: 4px;
+  background-color: #e91e63;
+  margin: 10px auto 20px auto;
+  border-radius: 2px;
+}
+
+
+.welcome{
+  margin-top: 10%;
+}

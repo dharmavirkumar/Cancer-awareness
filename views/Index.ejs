@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cancer Awareness & Support</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <%- include('partial/Navbar.ejs') %>
+    <%- include('partial/bootstrep.ejs') %>
+
+
+
+    <header>
+      <div class="home-div">
+        
+        <h1 class="welcome">Welcome to Cancer Awareness & Support</h1>
+      <p>Your journey towards knowledge and support starts here.</p>
+    
+    </div>
+      
+    </header>
+
+    <section class="about">
+      <h2>About Cancer Awareness</h2>
+      <span class="border-under"></span>
+      <p>
+        Cancer awareness is about spreading knowledge, offering support, and
+        encouraging early screening. Every message shared could help save a
+        life.
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <span class="border-under"></span> 
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2025 Cancer Awareness & Support | Made with ❤️</p>
+    </footer>
+  </body>
+</html>
